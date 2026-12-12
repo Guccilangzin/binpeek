@@ -1,0 +1,7 @@
+binpeek
+binpeek.exe
+*.o
+*.obj
+*.pdb
+.DS_Store
+Thumbs.db
